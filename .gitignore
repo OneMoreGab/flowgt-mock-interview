@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit a session: it holds the candidate's voice and CV-derived questions.
+sessions/
+*.raw
+*.wav
+*.srt
+*.vtt
+turns.jsonl
+session.json
+whisper.json

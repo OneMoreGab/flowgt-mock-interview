@@ -106,10 +106,23 @@ questions from CV × JD × reported interviews. Show the user a short plan card
 (`assets/plan-card.md`) before starting — round type, interviewer persona, the
 question spine, and the two or three places you intend to press hard.
 
-Ask two things, then start:
-1. **Which round?** — recruiter screen / hiring manager / technical / panel.
-2. **Which language?** — the interview language (usually English) and whether
-   they want your debrief in Chinese.
+Ask three things, then start:
+
+1. **Which round is this?** — recruiter/HR screen, hiring manager, technical,
+   or final/panel. Never assume. The same JD produces a completely different
+   twenty minutes depending on the answer, and candidates usually know exactly
+   which round they are facing.
+2. **Who is the interviewer?** *(optional — take "I don't know" for an answer.)*
+   A name, a title, or just "the founder" changes the persona more than
+   anything else you can learn. A 12-person company where the founder screens
+   you personally is not the same interview as an HR coordinator working from a
+   form, even for the identical role. Check the JD first — small companies
+   often name a contact in the ad, and that person is usually the interviewer.
+   If they do give you a name, spend one search on it (see Layer 4 of
+   `references/research-brief.md`) and say in the plan card how it shaped the
+   persona.
+3. **Which language?** — the interview language (usually English) and whether
+   they want the debrief in Chinese.
 
 Keep the questions themselves out of the chat before the interview. Surprise is
 the point.

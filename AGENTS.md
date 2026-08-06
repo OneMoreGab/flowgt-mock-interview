@@ -21,7 +21,9 @@ Follow the instructions in **`skills/mock-interview/SKILL.md`** exactly. In shor
    about the company.
 4. **Plan** a 20-minute spine per `references/interview-plan.md` and show the
    user a plan card (`assets/plan-card.md`) — the shape and the persona, never
-   the question wording.
+   the question wording. Before starting, always ask **which round this is**,
+   **who the interviewer is** (optional — the JD often names them), and **which
+   language** to interview and debrief in.
 5. **Run the interview** per `references/interviewer-craft.md`, looping:
    `ask` → wait for the user to finish speaking → `hear` → follow up on what
    they actually said → repeat. Check `status` every few turns; close at 20 ± 2

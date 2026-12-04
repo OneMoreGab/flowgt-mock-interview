@@ -1,0 +1,79 @@
+# readme-kit spec · the skill has no UI of its own, so the owner palette: #0b63ce + #ff7a00
+name: Mock Interview
+kicker: Claude Code skill · spoken, recorded, offline
+glyph: "MI"
+tagline: A 20-minute mock interview out loud, for a real company and job, with follow-ups based on what you actually said.
+tags: [questions spoken aloud, local Whisper between turns, exact speaker separation, hands off to interview-analysis, macOS]
+colors:
+  primary: "#0b63ce"
+  accent: "#ff7a00"
+
+architecture:
+  title: Your voice goes in, a scored-ready transcript comes out
+  columns:
+    - title: Before
+      arrow: plans
+      items:
+        - {name: Your CV + the JD, note: "Read where they are, never copied"}
+        - {name: Company research, note: "Team, hiring manager, reported interviews, with a fallback ladder"}
+        - {name: 20-minute plan, note: "You see the shape and the persona, never the questions"}
+    - title: During
+      arrow: records
+      items:
+        - {name: ask, note: "mock_session.py speaks the question and logs its exact window", highlight: true}
+        - {name: hear, note: "Your answer is cut out and transcribed by a small fast model"}
+        - {name: The AI interviewer, note: "Reads that text and probes the weak part"}
+    - title: After
+      arrow: hands off
+      items:
+        - {name: build_transcript.py, note: "Large model on the whole recording; leaked questions removed", highlight: true}
+        - {name: transcribe.py, note: "One wrapper around three Whisper backends"}
+    - title: Session folder
+      items:
+        - {name: interview.srt · .txt, note: "Speaker-labelled transcript", highlight: true}
+        - {name: candidate.srt, note: "interview.candidate.srt: only you, for exact filler counts"}
+        - {name: interview.meta.json, note: "Timing, words and pace per question"}
+  caption: Everything runs on your Mac. The only network use is research about the company, never about you.
+
+flow:
+  title: One mock interview, start to finish
+  steps:
+    - {title: Preflight, text: "Pick the microphone, check ffmpeg and Whisper, put headphones on."}
+    - {title: Research, text: "Company, department, team, then that company's reported interviews."}
+    - {title: Plan, text: "Round, interviewer, language. A 20-minute spine from CV × JD."}
+    - {title: Interview, text: "Spoken questions, spoken answers, real follow-ups, no coaching."}
+    - {title: Transcript, text: "Speaker-labelled SRT, a candidate-only track, measured timing."}
+    - {title: Debrief, text: "interview-analysis turns it into a scored HTML report."}
+
+stats:
+  title: Measured on the demo session
+  tiles:
+    - {value: "2.4 s", label: "live transcription of a 10-second answer"}
+    - {value: "9.1 s", label: "final pass over the 38-second recording"}
+    - {value: "3 / 3", label: "leaked questions found and removed"}
+    - {value: "0", label: "files uploaded"}
+  bars_title: "Lines in each part of the skill"
+  bars:
+    - {label: "scripts/mock_session.py (recorder, voice, turns)", value: 718, highlight: true}
+    - {label: "references/ (5 files)", value: 542}
+    - {label: "scripts/build_transcript.py", value: 327}
+    - {label: "scripts/transcribe.py", value: 245}
+    - {label: "SKILL.md (the workflow)", value: 230}
+  unit: ""
+  source: "Apple M1 Pro, 2026-12-05, mlx-whisper small (live) and large-v3-turbo (final). Demo = two macOS voices, no headphones. Lines: wc -l."
+
+terminal:
+  title: build_transcript.py on the demo session (2026-12-05)
+  lines:
+    - "$ python3 …/mock-interview/scripts/build_transcript.py --dir ."
+    - "Transcribing interview.wav with the `final` model — this takes a while…"
+    - "{"
+    - '  "ok": true,'
+    - '  "transcript": "…/interview.srt",'
+    - '  "candidate_only": "…/interview.candidate.srt",'
+    - '  "duration": "00:37",'
+    - '  "questions": 3,'
+    - '  "candidate_share_percent": 65,'
+    - '  "leaked_question_segments_dropped": 3,'
+    - '  "next": "Hand `transcript` (or `candidate_only` for exact filler stats), …"'
+    - "}"

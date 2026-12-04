@@ -1,0 +1,50 @@
+{
+  "generated_by": "flowgt mock-interview",
+  "started_at": "2026-12-05T12:20:00",
+  "ended_at": "2026-12-05T12:20:40",
+  "duration": "00:37",
+  "duration_seconds": 36.8,
+  "target_minutes": 20,
+  "language": "en",
+  "candidate_speaking_time": "00:24",
+  "candidate_share_percent": 65,
+  "questions": 3,
+  "followups": 1,
+  "leaked_question_segments_dropped": 3,
+  "exchanges": [
+    {
+      "index": 1,
+      "kind": "question",
+      "asked_at": "00:01",
+      "asked_at_seconds": 0.8,
+      "question": "Tell me about a data pipeline you built that you are proud of.",
+      "answer_duration": "00:10",
+      "answer_duration_seconds": 9.9,
+      "answer_words": 26,
+      "wpm": 156.9
+    },
+    {
+      "index": 2,
+      "kind": "followup",
+      "asked_at": "00:16",
+      "asked_at_seconds": 16.0,
+      "question": "From what to what, and who measured it?",
+      "answer_duration": "00:07",
+      "answer_duration_seconds": 7.3,
+      "answer_words": 24,
+      "wpm": 197.3
+    },
+    {
+      "index": 3,
+      "kind": "question",
+      "asked_at": "00:28",
+      "asked_at_seconds": 27.5,
+      "question": "Why do you want to join Example Limited?",
+      "answer_duration": "00:07",
+      "answer_duration_seconds": 6.8,
+      "answer_words": 21,
+      "wpm": 184.8
+    }
+  ],
+  "note": "Speakers are separated exactly: interviewer lines are the scripted question text, candidate lines are whisper output with the interviewer's speaking windows removed. Disfluency counts run on interview.candidate.srt measure the candidate only."
+}

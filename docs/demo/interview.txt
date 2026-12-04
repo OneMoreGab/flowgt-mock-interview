@@ -1,0 +1,19 @@
+[00:01] INTERVIEWER:
+Tell me about a data pipeline you built that you are proud of.
+
+[00:05] CANDIDATE:
+Um, sure. At my last team I replaced 12 spreadsheets with Python and SQL jobs that run every morning.
+We improved report performance by about 40%.
+
+[00:16] INTERVIEWER:
+From what to what, and who measured it?
+
+[00:19] CANDIDATE:
+The weekly report went from about 2 days to 20 minutes.
+I measured it from the job logs, and my manager checked the numbers.
+
+[00:28] INTERVIEWER:
+Why do you want to join Example Limited?
+
+[00:30] CANDIDATE:
+You are moving the data platform to the cloud, and, uh, that is exactly the work I want to do next.

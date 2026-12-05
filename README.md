@@ -9,7 +9,7 @@
 
 ## 1 · What it is
 
-**Practise your interview out loud before the one that counts. The computer asks the questions in a real voice, you answer into your microphone, and the AI interviewer follows up on what you actually said. At the end you get a transcript that [interview-analysis](https://github.com/GabrielPower1969/flowgt-interview-analysis) turns into a scored report.**
+**Practise your interview out loud before the one that counts. The computer asks the questions in a real voice, you answer into your microphone, and the AI interviewer follows up on what you actually said. At the end you get a transcript that [interview-analysis](https://github.com/OneMoreGab/flowgt-interview-analysis) turns into a scored report.**
 
 Reading a prep report silently is not the same as saying "why this company" to another voice with a microphone running. Give this skill your CV and the job ad. It researches the company, the team and what other candidates report about that company's interviews, plans 20 minutes, and then interviews you. Each answer is transcribed on your Mac in a couple of seconds, so when you say *"we improved performance by about 40%"*, the next thing you hear is *"From what to what, and who measured it?"*
 
@@ -53,7 +53,7 @@ interview-prep  →  ✦ mock-interview ✦  →  interview-analysis
 ## 4 · Install
 
 ```bash
-git clone https://github.com/GabrielPower1969/flowgt-mock-interview.git
+git clone https://github.com/OneMoreGab/flowgt-mock-interview.git
 cp -r flowgt-mock-interview-skill/skills/mock-interview ~/.claude/skills/
 brew install ffmpeg
 python3 ~/.claude/skills/mock-interview/scripts/mock_session.py setup     # a venv with a Whisper backend
